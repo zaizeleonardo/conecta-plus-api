@@ -101,8 +101,11 @@ Os testes unitários de `DiagnosticoService` cobrem a regra principal do sistema
 
 ## 🌐 Ambiente publicado
 
-- **API:** https://conecta-plus-api-production.up.railway.app
-- **Frontend:** https://conecta-plus-front.vercel.app
+- **API (Render):** https://conecta-plus-api.onrender.com
+- **Documentação (Swagger):** https://conecta-plus-api.onrender.com/swagger-ui.html
+- **Frontend (Vercel):** https://conecta-plus-front.vercel.app
+
+> A API está no plano gratuito do Render: o primeiro acesso depois de um tempo parado pode levar cerca de 1 minuto para responder.
 
 A raiz da API pode retornar `403`, pois os endpoints da aplicação possuem regras de autenticação/autorização. A integração deve ser testada pelo frontend ou pelos endpoints apropriados.
 
